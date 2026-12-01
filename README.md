@@ -14,6 +14,8 @@
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teja75003@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download-CAFF54?style=for-the-badge&logo=googledrive&logoColor=090A08)](https://drive.google.com/file/d/1SknwOn0uy4_Thfxtp_JNLkXe02BPu3-s/view?usp=sharing)
 
+[![Profile views](https://komarev.com/ghpvc/?username=TEJA-100&label=Profile%20views&color=CAFF54&labelColor=171914&style=for-the-badge)](https://github.com/TEJA-100)
+
 </div>
 
 ---
@@ -30,7 +32,7 @@ I’m **Teja Sai Gudla**, an Electronics and Communication Engineering undergrad
   <img src="https://img.shields.io/badge/Internship-2%20months-171914?style=flat-square&labelColor=171914&color=CAFF54" alt="Two-month MERN stack internship" />
 </p>
 
-## Skills
+## What I Work With
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,html,css,react,tailwind,bootstrap,nodejs,express,mongodb,firebase,git,github,vscode&theme=dark" alt="Technology icons: C, C++, Java, JavaScript, Python, HTML, CSS, React, Tailwind, Bootstrap, Node.js, Express, MongoDB, Firebase, Git, GitHub, VS Code" />
@@ -40,7 +42,7 @@ I’m **Teja Sai Gudla**, an Electronics and Communication Engineering undergrad
   <img src="https://img.shields.io/badge/Arduino%20Uno-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino Uno" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/NodeMCU-20232A?style=flat-square&logo=esphome&logoColor=white" alt="NodeMCU" />
-
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="MQTT" />
   <img src="https://img.shields.io/badge/ThingSpeak-2D9CDB?style=flat-square&logo=mathworks&logoColor=white" alt="ThingSpeak" />
   <img src="https://img.shields.io/badge/Blynk%20IoT-24C48E?style=flat-square&logo=blynk&logoColor=white" alt="Blynk IoT" />
   <img src="https://img.shields.io/badge/EasyEDA-1766AA?style=flat-square&logo=easyeda&logoColor=white" alt="EasyEDA" />
@@ -85,7 +87,11 @@ I’m **Teja Sai Gudla**, an Electronics and Communication Engineering undergrad
       <p>A responsive design-course website covering curriculum, tools, pricing, certification, and student reviews.</p>
       <p><a href="https://github.com/TEJA-100/DesignHub">↗ Repository</a> · <a href="https://designhub-ts.netlify.app/">↗ Live demo</a></p>
     </td>
-  
+    <td width="50%" valign="top">
+      <h3><a href="https://js-projects-ashy.vercel.app/">Profile Card Generator</a></h3>
+      <p>A shareable profile-card builder with social links, local storage, and Firebase-backed data.</p>
+      <p><a href="https://github.com/TEJA-100/Js-Projects/tree/main/ProfileCardGenerator">↗ Repository</a> · <a href="https://js-projects-ashy.vercel.app/">↗ Live demo</a></p>
+    </td>
   </tr>
 </table>
 
@@ -142,7 +148,13 @@ Live profile cards make this section a small, cross-platform progress dashboard.
 
 <p align="center"><a href="https://codolio.com/profile/Teja%20Sai%20GUDLA">View all problem-solving profiles together on Codolio ↗</a></p>
 
-## GitHub Activity
+## 🔥 GitHub Streak
+
+<p align="center">
+  <a href="https://github.com/TEJA-100"><img src="https://streak-stats.demolab.com?user=TEJA-100&theme=dark&hide_border=true&background=090A08&ring=CAFF54&fire=CAFF54&currStreakLabel=CAFF54&sideLabels=92958D&dates=92958D&currStreakNum=F2F3ED&sideNums=F2F3ED" alt="GitHub contribution total, current streak, and longest streak for TEJA-100" width="100%" /></a>
+</p>
+
+## 📊 GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/TEJA-100"><img height="165" src="https://github-stats-extended.vercel.app/api?username=TEJA-100&show_icons=true&hide_border=true&bg_color=090A08&title_color=CAFF54&icon_color=CAFF54&text_color=F2F3ED" alt="GitHub contribution and repository statistics for TEJA-100" /></a>
