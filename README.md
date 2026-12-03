@@ -14,7 +14,7 @@
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teja75003@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download-CAFF54?style=for-the-badge&logo=googledrive&logoColor=090A08)](https://drive.google.com/file/d/1SknwOn0uy4_Thfxtp_JNLkXe02BPu3-s/view?usp=sharing)
 
-[![Profile views](https://komarev.com/ghpvc/?username=TEJA-100&label=Profile%20views&color=CAFF54&labelColor=171914&style=for-the-badge)](https://github.com/TEJA-100)
+[![Profile views](https://komarev.com/ghpvc/?username=TEJA-100&label=Profile%20views&color=000000&labelColor=171914&style=for-the-badge)](https://github.com/TEJA-100)
 
 </div>
 
